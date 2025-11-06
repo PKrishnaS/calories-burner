@@ -1,0 +1,5 @@
+Key Findings
+- Duration shows strong positive correlation with Calories (r ≈ 0.96).
+- Weight contributes positively to predicted calories.
+- Heart Rate helps explain high-calorie outliers.
+- Best model: Random Forest | R² = 0.998 | RMSE = 2.85
